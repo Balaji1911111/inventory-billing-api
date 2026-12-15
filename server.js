@@ -6,6 +6,8 @@ app.get('/hello', (req, res) => {
     res.send('hello');
 });
 
+app.use('/categories', require('./routes/categoryRoutes'));
+
 const initDb = require('./initDb');
 
 initDb()
